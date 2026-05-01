@@ -339,6 +339,16 @@ textarea:focus {
   font-weight: 800;
 }
 
+.notice {
+  margin: 0 0 24px;
+  padding: 14px 16px;
+  color: #0f6b52;
+  background: #e9fbf5;
+  border: 1px solid #bcebdc;
+  border-radius: 14px;
+  font-weight: 800;
+}
+
 .items-header {
   justify-content: space-between;
 }
@@ -464,9 +474,11 @@ textarea:focus {
 .saved-invoice {
   align-items: center;
   padding: 12px;
+  color: inherit;
   background: #f8fafd;
   border: 1px solid var(--line);
   border-radius: 14px;
+  text-decoration: none;
 }
 
 .readable {

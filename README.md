@@ -1,24 +1,29 @@
-# InvoiceMaker
+# InvoiceMaker PHP
 
-A dependency-free invoice generation project for small businesses. Users can create a free local account, save their business name, contact number, and address, then create printable invoices in the browser.
+A PHP invoice generation project for small businesses. Users can create a free session account, save their business name, contact number, and address, then create printable invoices.
 
 ## Features
 
-- Free local account form stored in browser localStorage
-- Business profile with name, phone, address, currency, and tax label
+- PHP forms for free account and business profile setup
+- Server-side JSON storage per PHP session in `data/`
 - Invoice builder with client details, dates, line items, discounts, taxes, notes, preview, save, and print/PDF support
-- Saved invoice history in the browser
-- Responsive marketing layout with About, Contact, Privacy Policy, and Terms pages for AdSense-readiness
+- Saved invoice history for the current session
+- Responsive public pages: About, Contact, Privacy Policy, and Terms
+- Original invoice guidance content to support AdSense review preparation
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder with any static file server:
+Use PHP's built-in server from the project root:
 
 ```bash
-python3 -m http.server 8000
+php -S localhost:8000
 ```
 
-Then visit `http://localhost:8000`.
+Then visit `http://localhost:8000/index.php`.
+
+## Deployment notes
+
+The `data/` directory must be writable by PHP. This demo stores data in JSON files keyed by PHP session ID. For production use, add real authentication, database storage, backups, CSRF protection, and a data deletion process.
 
 ## AdSense approval checklist
 
