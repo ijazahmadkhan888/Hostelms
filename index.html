@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Free Invoice Generator for Small Businesses | InvoiceMaker</title>
+    <meta
+      name="description"
+      content="Create a free local account, save your business details, and generate professional invoices from your browser."
+    />
+    <link rel="canonical" href="/" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="index.html" aria-label="InvoiceMaker home">
+          <span class="brand-mark">IM</span>
+          <span>InvoiceMaker</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          Menu
+        </button>
+        <div class="nav-links" id="site-menu">
+          <a href="#features">Features</a>
+          <a href="#invoice-app">Create Invoice</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a class="button button-small" href="#account">Free account</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Free invoice generation project</p>
+            <h1>Create professional invoices from a free local account.</h1>
+            <p class="hero-copy">
+              Save your business name, contact number, and address once. Then create, preview,
+              print, and reuse invoices directly in your browser.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#invoice-app">Start creating invoices</a>
+              <a class="button button-secondary" href="#guide">Read the guide</a>
+            </div>
+          </div>
+          <aside class="hero-card" aria-label="Invoice preview summary">
+            <div class="mini-invoice">
+              <div>
+                <strong>Invoice #2026-001</strong>
+                <span>Due on receipt</span>
+              </div>
+              <div class="mini-line"></div>
+              <div class="mini-row"><span>Website design</span><strong>$450.00</strong></div>
+              <div class="mini-row"><span>Hosting setup</span><strong>$80.00</strong></div>
+              <div class="mini-total"><span>Total</span><strong>$530.00</strong></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Built for small teams</p>
+            <h2>Everything needed for simple invoice work</h2>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h3>Free account</h3>
+              <p>
+                Create a local browser account with your name and email. No payment details are
+                required.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Business profile</h3>
+              <p>
+                Store your business name, contact number, address, tax label, and currency for
+                consistent invoices.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Invoice builder</h3>
+              <p>
+                Add clients, line items, discounts, taxes, and notes. Print or save the final
+                invoice as a PDF using your browser.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section app-section" id="invoice-app">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Create invoice</p>
+            <h2>Your invoice workspace</h2>
+            <p>
+              This demo stores data in localStorage on your device. It is useful for a free
+              frontend project and does not send personal information to a server.
+            </p>
+          </div>
+
+          <div class="workspace">
+            <aside class="panel" id="account">
+              <h3>1. Free account</h3>
+              <form id="account-form" class="stacked-form">
+                <label>
+                  Full name
+                  <input id="account-name" name="name" type="text" placeholder="Ayesha Khan" required />
+                </label>
+                <label>
+                  Email address
+                  <input
+                    id="account-email"
+                    name="email"
+                    type="email"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </label>
+                <button class="button" type="submit">Save free account</button>
+                <p class="form-status" id="account-status" role="status"></p>
+              </form>
+
+              <h3>2. Business details</h3>
+              <form id="business-form" class="stacked-form">
+                <label>
+                  Business name
+                  <input
+                    id="business-name"
+                    name="businessName"
+                    type="text"
+                    placeholder="Bright Services"
+                    required
+                  />
+                </label>
+                <label>
+                  Contact number
+                  <input id="business-phone" name="phone" type="tel" placeholder="+1 555 0100" required />
+                </label>
+                <label>
+                  Business address
+                  <textarea
+                    id="business-address"
+                    name="address"
+                    rows="3"
+                    placeholder="Street, city, state, country"
+                    required
+                  ></textarea>
+                </label>
+                <div class="two-columns">
+                  <label>
+                    Currency
+                    <input id="business-currency" name="currency" type="text" maxlength="5" value="$" />
+                  </label>
+                  <label>
+                    Tax label
+                    <input id="business-tax-label" name="taxLabel" type="text" value="Tax" />
+                  </label>
+                </div>
+                <button class="button" type="submit">Save business profile</button>
+                <p class="form-status" id="business-status" role="status"></p>
+              </form>
+            </aside>
+
+            <section class="panel">
+              <h3>3. Invoice details</h3>
+              <form id="invoice-form" class="stacked-form">
+                <div class="two-columns">
+                  <label>
+                    Invoice number
+                    <input id="invoice-number" name="invoiceNumber" type="text" required />
+                  </label>
+                  <label>
+                    Invoice date
+                    <input id="invoice-date" name="invoiceDate" type="date" required />
+                  </label>
+                </div>
+                <div class="two-columns">
+                  <label>
+                    Due date
+                    <input id="due-date" name="dueDate" type="date" />
+                  </label>
+                  <label>
+                    Payment terms
+                    <input id="payment-terms" name="paymentTerms" type="text" value="Due on receipt" />
+                  </label>
+                </div>
+                <label>
+                  Client name
+                  <input id="client-name" name="clientName" type="text" placeholder="Client company" required />
+                </label>
+                <label>
+                  Client address
+                  <textarea
+                    id="client-address"
+                    name="clientAddress"
+                    rows="3"
+                    placeholder="Client billing address"
+                  ></textarea>
+                </label>
+
+                <div class="items-header">
+                  <h4>Line items</h4>
+                  <button class="button button-secondary button-small" id="add-item" type="button">
+                    Add item
+                  </button>
+                </div>
+                <div id="items-list" class="items-list"></div>
+
+                <div class="two-columns">
+                  <label>
+                    Discount
+                    <input id="discount" name="discount" type="number" min="0" step="0.01" value="0" />
+                  </label>
+                  <label>
+                    Tax rate (%)
+                    <input id="tax-rate" name="taxRate" type="number" min="0" step="0.01" value="0" />
+                  </label>
+                </div>
+                <label>
+                  Notes
+                  <textarea
+                    id="invoice-notes"
+                    name="notes"
+                    rows="3"
+                    placeholder="Payment instructions, thank-you note, or bank details"
+                  ></textarea>
+                </label>
+                <div class="form-actions">
+                  <button class="button" type="submit">Save invoice</button>
+                  <button class="button button-secondary" id="new-invoice" type="button">New invoice</button>
+                  <button class="button button-secondary" id="print-invoice" type="button">Print / save PDF</button>
+                </div>
+                <p class="form-status" id="invoice-status" role="status"></p>
+              </form>
+            </section>
+          </div>
+
+          <div class="preview-layout">
+            <section class="invoice-preview" id="invoice-preview" aria-live="polite"></section>
+            <aside class="panel">
+              <h3>Saved invoices</h3>
+              <p class="muted">Saved locally in this browser.</p>
+              <div id="saved-invoices" class="saved-invoices"></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section content-section" id="guide">
+        <div class="container readable">
+          <p class="eyebrow">Invoice guide</p>
+          <h2>How to make invoices that clients understand</h2>
+          <p>
+            A clear invoice should show who is billing, who is being billed, what work was
+            completed, the payment amount, and when payment is due. Include your business contact
+            number and address so clients can verify details quickly.
+          </p>
+          <p>
+            Before sending an invoice, check quantities, rates, tax percentage, and payment
+            instructions. If your local rules require business registration, tax numbers, or
+            specific invoice wording, add those details in the notes field.
+          </p>
+          <p>
+            For AdSense review, this project includes helpful original content, visible navigation,
+            a contact page, privacy policy, terms page, and a clean responsive layout. You should
+            connect a real domain and add more niche invoice articles before applying.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong>InvoiceMaker</strong>
+          <p>Create free invoices from your browser.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
