@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 require __DIR__ . '/includes/bootstrap.php';
 
-$title = 'About InvoiceMaker | PHP Free Invoice Generator';
-$description = 'Learn about InvoiceMaker, a PHP invoice generator for freelancers and small businesses.';
+$title = 'About InvoiceJin | PHP Free Invoice Generator';
+$description = 'Learn about InvoiceJin, a PHP invoice generator for freelancers and small businesses.';
 $canonical = '/about.php';
 $currentPage = 'about';
 
@@ -16,7 +16,7 @@ require __DIR__ . '/includes/header.php';
         <p class="eyebrow">About us</p>
         <h1>Helping small businesses create clear invoices</h1>
         <p>
-          InvoiceMaker is a PHP invoice generation project designed for freelancers, service
+          InvoiceJin is a PHP invoice generation project designed for freelancers, service
           providers, students, and small business owners who need a simple billing document without
           complex accounting software.
         </p>

@@ -1,8 +1,8 @@
 <?php
 require __DIR__ . '/includes/bootstrap.php';
 
-$title = 'Contact | InvoiceMaker';
-$description = 'Contact InvoiceMaker for questions about the free PHP invoice generator project.';
+$title = 'Contact | InvoiceJin';
+$description = 'Contact InvoiceJin for questions about the free PHP invoice generator project.';
 $currentPage = 'contact';
 include __DIR__ . '/includes/header.php';
 ?>
@@ -12,7 +12,7 @@ include __DIR__ . '/includes/header.php';
         <p class="eyebrow">Contact</p>
         <h1>We welcome product questions and feedback.</h1>
         <p>
-          InvoiceMaker is a PHP demo project for invoice generation. If you publish this site,
+          InvoiceJin is a PHP demo project for invoice generation. If you publish this site,
           replace the sample email address below with your real support inbox before applying for
           advertising programs.
         </p>

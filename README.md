@@ -1,4 +1,4 @@
-# InvoiceMaker PHP
+# InvoiceJin PHP
 
 A PHP invoice generation project for small businesses. Users can create a free session account, save their business name, contact number, and address, then create printable invoices.
 

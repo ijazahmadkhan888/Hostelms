@@ -2,8 +2,8 @@
 declare(strict_types=1);
 
 require __DIR__ . '/includes/bootstrap.php';
-$title = 'Terms of Use | InvoiceMaker';
-$description = "Read the terms for using InvoiceMaker's free PHP invoice generator.";
+$title = 'Terms of Use | InvoiceJin';
+$description = "Read the terms for using InvoiceJin's free PHP invoice generator.";
 $currentPage = 'terms';
 require __DIR__ . '/includes/header.php';
 ?>
@@ -13,12 +13,12 @@ require __DIR__ . '/includes/header.php';
         <p class="eyebrow">Terms</p>
         <h1>Terms of use</h1>
         <p>
-          By using InvoiceMaker, you agree to use the tool responsibly and verify every invoice
+          By using InvoiceJin, you agree to use the tool responsibly and verify every invoice
           before sharing it with a customer or client.
         </p>
         <h2>Free PHP invoice tool</h2>
         <p>
-          InvoiceMaker is provided as a free invoice generation project. It runs on PHP and stores
+          InvoiceJin is provided as a free invoice generation project. It runs on PHP and stores
           entered account, business, and invoice details in JSON files associated with your session.
         </p>
         <h2>No professional advice</h2>
@@ -41,7 +41,7 @@ require __DIR__ . '/includes/header.php';
         <h2>Contact</h2>
         <p>
           For terms questions, email
-          <a href="mailto:hello@invoicemaker.example">hello@invoicemaker.example</a>.
+          <a href="mailto:hello@invoicejin.example">hello@invoicejin.example</a>.
         </p>
       </article>
     </main>

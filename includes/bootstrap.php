@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 session_start();
 
-const APP_NAME = 'InvoiceMaker';
+const APP_NAME = 'InvoiceJin';
 const DATA_DIR = __DIR__ . '/../data';
 
 if (!is_dir(DATA_DIR)) {

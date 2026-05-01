@@ -1,6 +1,6 @@
 <?php
 $currentPage = $currentPage ?? '';
-$title = $title ?? 'InvoiceMaker';
+$title = $title ?? 'InvoiceJin';
 $description = $description ?? 'Create a free account, save business details, and generate invoices with PHP.';
 $canonical = $canonical ?? '';
 ?>
@@ -19,9 +19,9 @@ $canonical = $canonical ?? '';
   <body>
     <header class="site-header">
       <nav class="nav container" aria-label="Main navigation">
-        <a class="brand" href="index.php" aria-label="InvoiceMaker home">
-          <span class="brand-mark">IM</span>
-          <span>InvoiceMaker</span>
+        <a class="brand" href="index.php" aria-label="InvoiceJin home">
+          <span class="brand-mark">IJ</span>
+          <span>InvoiceJin</span>
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
           Menu

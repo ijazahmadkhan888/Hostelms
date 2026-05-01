@@ -1,7 +1,7 @@
     <footer class="site-footer">
       <div class="container footer-grid">
         <div>
-          <strong>InvoiceMaker</strong>
+          <strong>InvoiceJin</strong>
           <p>Create free invoices with a simple PHP app.</p>
         </div>
         <nav aria-label="Footer navigation">

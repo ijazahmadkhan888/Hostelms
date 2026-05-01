@@ -3,8 +3,8 @@ declare(strict_types=1);
 
 require __DIR__ . '/includes/bootstrap.php';
 
-$title = 'Privacy Policy | InvoiceMaker';
-$description = 'Read the InvoiceMaker privacy policy for account data, invoice records, analytics, and advertising.';
+$title = 'Privacy Policy | InvoiceJin';
+$description = 'Read the InvoiceJin privacy policy for account data, invoice records, analytics, and advertising.';
 $canonical = '/privacy.php';
 $currentPage = 'privacy';
 require __DIR__ . '/includes/header.php';
@@ -13,10 +13,10 @@ require __DIR__ . '/includes/header.php';
     <main class="section">
       <article class="container readable legal-page">
         <p class="eyebrow">Privacy Policy</p>
-        <h1>How InvoiceMaker handles information</h1>
+        <h1>How InvoiceJin handles information</h1>
         <p><strong>Effective date:</strong> May 1, 2026</p>
         <p>
-          InvoiceMaker is a PHP-based invoice generator. The current project saves account,
+          InvoiceJin is a PHP-based invoice generator. The current project saves account,
           business, and invoice information in server-side JSON files connected to your PHP
           session so your draft workspace can be restored while you use the site.
         </p>
